@@ -1,0 +1,56 @@
+body{
+    background-color: thistle;
+
+} .road{
+    width: 100%;
+    height: 200px;
+}
+.roads{
+    position: relative;
+    top: 200px;
+}
+.car{
+    width: 300px;
+    position: relative;
+    bottom: 200px;
+    animation: ca 5s  0.1s infinite linear backwards;
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+}
+.ty1{
+    width: 50px;
+    position: relative;
+bottom: 202px;
+right: 255px;
+animation: tyer 5s  0.1s infinite  linear ;}
+.ty2{
+    width: 50px;
+    position: relative;
+bottom: 202px;
+right: 136px;
+animation: tyer 5s  0.1s infinite  linear ;
+
+}
+@keyframes tyer {
+        0%{
+transform: translate(-500px) rotate(0);
+
+    }
+
+    100%{
+        
+transform: translate(1100px) rotate(360deg);
+
+    
+}
+}
+
+@keyframes ca {
+        0%{
+transform: translate(-500px);
+    }
+
+    100%{
+transform: translate(1100px);
+    
+}
+}
